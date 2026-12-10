@@ -4,16 +4,14 @@ import AppKit
 enum RamDockTools {
     static func server() -> MCPServer {
         MCPServer(
-            name: "ramdock",
-            instructions: "Live RAM and CPU usage of this Mac and of its processes. Read-only: it cannot quit processes.",
+            name: RamDockCatalog.serverName,
+            instructions: RamDockCatalog.instructions,
             tools: [systemUsage, topProcesses]
         )
     }
 
     private static let systemUsage = MCPTool(
-        name: "get_system_usage",
-        description: "Current memory (used, total, swap) and CPU usage of this Mac, plus model, chip, macOS version, uptime and free disk space.",
-        inputSchema: ["type": "object", "properties": [String: Any]()],
+        RamDockCatalog.systemUsage,
         handler: { _ in
             let stats = SystemStats()
             _ = stats.cpuUsage()
@@ -44,17 +42,7 @@ enum RamDockTools {
     )
 
     private static let topProcesses = MCPTool(
-        name: "list_top_processes",
-        description: "The processes using the most memory or CPU right now. Memory is the physical footprint, the same number Activity Monitor shows; CPU is measured over one second, where 100 means one full core.",
-        inputSchema: [
-            "type": "object",
-            "properties": [
-                "sort_by": ["type": "string", "enum": ["memory", "cpu"], "default": "memory"],
-                "limit": ["type": "integer", "minimum": 1, "maximum": 50, "default": 10],
-                "apps_only": ["type": "boolean", "default": false,
-                              "description": "Only apps with a Dock icon, without background processes"],
-            ],
-        ],
+        RamDockCatalog.topProcesses,
         handler: { args in
             let sortBy = args.string("sort_by") ?? "memory"
             guard sortBy == "memory" || sortBy == "cpu" else { throw MCPToolError("sort_by must be memory or cpu") }
