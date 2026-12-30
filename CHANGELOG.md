@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Checks for updates every hour instead of every 6
+
 ## 1.1.0
 
 - **MCP server**: Claude, Cursor and other MCP clients can ask RamDock about memory, CPU and the heaviest processes (`RamDock --mcp`). Read-only: an AI can't quit processes
