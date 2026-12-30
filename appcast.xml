@@ -6,22 +6,21 @@
         <description>RamDock update feed</description>
         <language>en</language>
         <item>
-            <title>Version 1.1.0</title>
-            <pubDate>Fri, 30 Oct 2026 21:25:43 +0100</pubDate>
-            <sparkle:version>2</sparkle:version>
-            <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+            <title>Version 1.1.1</title>
+            <pubDate>Wed, 30 Dec 2026 02:48:42 +0100</pubDate>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description><![CDATA[
-<h3>Ask your AI assistant</h3>
+<h3>New versions reach you sooner</h3>
 <ul>
-<li><b>MCP server</b> — Claude, Cursor and other MCP clients can now ask RamDock how much memory and CPU your Mac is using and which processes are the heaviest. Set it up in one line: see “Use it with Claude” in the README.</li>
-<li><b>Read-only</b> — an AI can look, but it can't quit or kill anything through RamDock.</li>
+<li><b>Hourly update checks</b> — RamDock now looks for updates every hour instead of every 6.</li>
 </ul>
             ]]></description>
-            <enclosure url="https://github.com/simonsruggi/RamDock/releases/download/v1.1.0/RamDock.zip"
+            <enclosure url="https://github.com/simonsruggi/RamDock/releases/download/v1.1.1/RamDock.zip"
                        type="application/octet-stream"
-                       sparkle:edSignature="HjSci/VYmdufjNyj0rUSL1/dpOAv/fK8lS/BSksOpk6gtDPCxoGG9YXIqWRoBUGLJYjsxD9VuNq+YS4oIxFHCg=="
-                       length="1623024"/>
+                       sparkle:edSignature="asMDkcA5ruD1XPGPxT1Y4VjwTbSvzkB4/sJK0t3z9xmyaJZ0UjESU3ED5MwKqushg2LnOF32PwBWaP/rLIMHAQ=="
+                       length="1623667"/>
         </item>
     </channel>
 </rss>
